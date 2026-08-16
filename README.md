@@ -12,3 +12,7 @@ https://1drv.ms/u/c/EE15856B766A73A6/IQCrPp7x4NoHTojUkttY3Os7AbA_U8Udrr5SbPRCO9m
 
 ## Data Source
 Raw data (Airbnb listings & reviews CSVs) not included due to file size — used for building the dashboard above.
+## Preview
+
+
+![Dashboard Screenshot](Screenshot%202026-08-16%20205214.png)
